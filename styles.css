@@ -147,3 +147,9 @@ object-fit:cover;
 display: block;
 margin: 0 auto;
 }
+.videoramo{
+width:80%;
+max/width:600px;
+display block;
+margin:20px auto;
+border-radius:15px;}
