@@ -147,9 +147,8 @@ object-fit:cover;
 display: block;
 margin: 0 auto;
 }
-.video-pagina{
-width:300;
-max/width:450px;
-display block;
-margin:40px auto;
-border-radius:80px;}
+.video/pagina{
+width: 300px;
+height: 300px;
+object-fit: cover;
+border-radius: 50%;}
